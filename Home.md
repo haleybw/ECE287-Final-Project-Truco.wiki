@@ -41,7 +41,7 @@ This project demonstrates how hardware design can be used to implement the card 
 ---- Video of functionality does not currently exist due to outlying issues with our VGA module and integration with the monitor.
 
 ---- FSM Developed by Bruin Haley and Ian Rodrigues
-![]("C:\Users\novab\Downloads\FSm.jpg")
+![](https://github.com/haleybw/ECE287-Final-Project-Truco/blob/main/FSm.jpg)
 
 
 ## Citations
