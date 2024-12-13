@@ -36,9 +36,13 @@ The final implementation of the Truco card game on FPGA handles all of the follo
 
 This project demonstrates how hardware design can be used to implement the card game Truco. Through the use of Verilog and FPGA hardware, we were able to achieve a system that not only simulates the game but also displays the results in real-time. The project involved multiple components: the game logic, VGA display, and score tracking, all of which worked together to create an enjoyable interactive experience. The FPGA’s parallel processing capabilities allowed for smooth game execution, and the use of Verilog provided an efficient way to model complex game rules.
 
-## Demo Video
+## Visual Resources
 
 ---- Video of functionality does not currently exist due to outlying issues with our VGA module and integration with the monitor.
+
+---- FSM Developed by Bruin Haley and Ian Rodrigues
+![]("C:\Users\novab\Downloads\FSm.jpg")
+
 
 ## Citations
 
